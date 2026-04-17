@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web</title>
+    <link rel="stylesheet" href="web.css">  
+</head>
+<body>
+
+    <h1>My Web Page</h1>
+    <p>This is my web just learning to code</p>
+
+    
+
+   <div class="container">
+    <button class="box" onclick="clicked()">Click Me</button>
+    <div class="slides">
+    <div class="slide active">Slide 1</div>
+    <div class="slide">Slide 2</div>
+    <div class="slide">Slide 3</div>
+</div>
+
+    <div class="box" onclick="goToSlide(0)">Box 1</div>
+    <div class="box" onclick="goToSlide(1)">Box 2</div>
+    <div class="box" onclick="goToSlide(2)">Box 3</div>
+</div>
+<div class="image-container">
+     <img class="image-slide active" src="480290968_122208063758229733_6729768060806780776_n.jpg">
+    <img class="image-slide" src="480229560_122208064322229733_5560580167364682189_n.jpg" alt="Slide 2 image">
+    <img class="image-slide" src="474532995_122202815684229733_8012309693635121172_n.jpg" alt="Slide 3 image">
+
+</div>
+
+    <script src="web.js"></script>
+
+</body>
+</html>
